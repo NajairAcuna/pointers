@@ -30,6 +30,6 @@ int main(){
     *temperaturePointer += 4;
 
     printf("%d\n", *temperaturePointer);
-    printf("%d\n", (void *)temperaturePointer);
+    printf("%p\n", (void *)temperaturePointer);
 
 }
