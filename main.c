@@ -1,35 +1,57 @@
 #include <stdio.h>
 #include <stdlib.h>
 
-int main(){
-    /*Lesson of Pointers*/
-    // int count = 4;
-    // int *countPointer = &count;
+// int main(){
+//     /*Lesson of Pointers*/
+//     // int count = 4;
+//     // int *countPointer = &count;
 
-    // *countPointer += 1;
-    // printf("%d\n", count);
-    // printf("%d\n", *countPointer);
+//     // *countPointer += 1;
+//     // printf("%d\n", count);
+//     // printf("%d\n", *countPointer);
 
 
-    /*Task to practice pointers*/
+//     /*Task to practice pointers*/
 
-    /*Tasks
-    *add 4 lines of C
-    *Print pointer, must be "18"
-    *Use pointer to increase the temperature by 4
-    *Pritn temperature directly, must display 22
-    *print the address in temperaturePointer. 
-    */
+//     /*Tasks
+//     *add 4 lines of C
+//     *Print pointer, must be "18"
+//     *Use pointer to increase the temperature by 4
+//     *Pritn temperature directly, must display 22
+//     *print the address in temperaturePointer. 
+//     */
 
-    int temperature = 18;
+//     // int temperature = 18;
     
-    printf("%d\n", temperature);
+//     // printf("%d\n", temperature);
 
 
-    int *temperaturePointer = &temperature;
-    *temperaturePointer += 4;
+//     // int *temperaturePointer = &temperature;
+//     // *temperaturePointer += 4;
 
-    printf("%d\n", *temperaturePointer);
-    printf("%p\n", (void *)temperaturePointer);
+//     // printf("%d\n", *temperaturePointer);
+//     // printf("%p\n", (void *)temperaturePointer);
+
+// }
+
+// void addOne(int *valuePointer){
+//     *valuePointer += 1;
+// }
+
+/*Task: Write a resetToZero function
+takes a pointer to an int and sets the int to 0 */
+void resetToZero(){
+    *
+}
+
+int main(void){
+    int score = 10;
+    // addOne(&score);
+    resetToZero(&score);
+    printf("%d\n", score);
+    return 0;
+
+
+
 
 }
