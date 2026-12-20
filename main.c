@@ -40,18 +40,18 @@
 
 /*Task: Write a resetToZero function
 takes a pointer to an int and sets the int to 0 */
-void resetToZero(){
-    *
+
+//void function that reset the origina integer into 0
+void resetToZero(int *scorePointer){
+    //rewrites score from 10 to 0
+    *scorePointer = 0;
 }
 
 int main(void){
     int score = 10;
     // addOne(&score);
     resetToZero(&score);
-    printf("%d\n", score);
+    printf("%d\n", score); //prints 0
     return 0;
-
-
-
 
 }
